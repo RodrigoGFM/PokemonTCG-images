@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SVJP",
   "tcgplayerGroupId": 23795,
-  "actualizado": "2026-11-29T02:32:49Z",
+  "actualizado": "2026-11-30T02:56:12Z",
   "cartas": [
     {
       "productId": 588604,
@@ -177,10 +177,10 @@
       "numeroNormalizado": "5",
       "variantes": {
         "Normal": {
-          "low": 1.0,
-          "mid": 99999.89,
+          "low": 99999.89,
+          "mid": 99999.9,
           "high": 99999.9,
-          "market": null,
+          "market": 1.0,
           "directLow": null
         }
       }

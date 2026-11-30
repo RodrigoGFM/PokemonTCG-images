@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SMI",
   "tcgplayerGroupId": 23875,
-  "actualizado": "2026-11-29T02:32:16Z",
+  "actualizado": "2026-11-30T02:55:39Z",
   "cartas": [
     {
       "productId": 596671,
@@ -99,9 +99,9 @@
       "numeroNormalizado": "7",
       "variantes": {
         "Holofoil": {
-          "low": 20.0,
+          "low": 19.5,
           "mid": 20.0,
-          "high": 20.0,
+          "high": 20.5,
           "market": 20.0,
           "directLow": null
         }
@@ -137,21 +137,6 @@
         }
       },
       "nombreProducto": "Quagsire"
-    },
-    {
-      "productId": 596680,
-      "numero": "010/038",
-      "numeroNormalizado": "10",
-      "variantes": {
-        "Normal": {
-          "low": 9.99,
-          "mid": 9.99,
-          "high": 9.99,
-          "market": 6.33,
-          "directLow": null
-        }
-      },
-      "nombreProducto": "Kyogre"
     },
     {
       "productId": 596681,
@@ -242,6 +227,21 @@
         }
       },
       "nombreProducto": "Eevee"
+    },
+    {
+      "productId": 596687,
+      "numero": "017/038",
+      "numeroNormalizado": "17",
+      "variantes": {
+        "Holofoil": {
+          "low": 11.0,
+          "mid": 11.0,
+          "high": 11.0,
+          "market": 11.76,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Eevee GX - 017/038"
     },
     {
       "productId": 596688,
@@ -520,7 +520,7 @@
       "variantes": {
         "Normal": {
           "low": 0.3,
-          "mid": 5.19,
+          "mid": 5.07,
           "high": 7.95,
           "market": null,
           "directLow": null
