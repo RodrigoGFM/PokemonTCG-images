@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "KLD",
   "tcgplayerGroupId": 23941,
-  "actualizado": "2026-11-30T02:54:29Z",
+  "actualizado": "2026-12-01T10:07:50Z",
   "cartas": [
     {
       "productId": 604835,
@@ -66,7 +66,7 @@
       "variantes": {
         "Holofoil": {
           "low": 4.0,
-          "mid": 5.49,
+          "mid": 5.5,
           "high": 5.5,
           "market": 5.5,
           "directLow": null
@@ -88,15 +88,29 @@
       }
     },
     {
+      "productId": 604842,
+      "numero": "001/015",
+      "numeroNormalizado": "1",
+      "variantes": {
+        "Normal": {
+          "low": 4.0,
+          "mid": 4.0,
+          "high": 4.0,
+          "market": 10.0,
+          "directLow": null
+        }
+      }
+    },
+    {
       "productId": 604843,
       "numero": "002/015",
       "numeroNormalizado": "2",
       "variantes": {
         "Normal": {
-          "low": 1.0,
-          "mid": 1.0,
-          "high": 3.5,
-          "market": null,
+          "low": 3.5,
+          "mid": 11.75,
+          "high": 20.0,
+          "market": 1.0,
           "directLow": null
         }
       }
@@ -136,7 +150,7 @@
       "variantes": {
         "Normal": {
           "low": 1.99,
-          "mid": 3.25,
+          "mid": 3.5,
           "high": 4.0,
           "market": null,
           "directLow": null
