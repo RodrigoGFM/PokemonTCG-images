@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "L3",
   "tcgplayerGroupId": 24024,
-  "actualizado": "2026-12-01T10:07:50Z",
+  "actualizado": "2026-12-02T17:00:11Z",
   "cartas": [
     {
       "productId": 608377,
@@ -115,13 +115,28 @@
       "variantes": {
         "1st Edition": {
           "low": 3.0,
-          "mid": 4.0,
-          "high": 5.0,
+          "mid": 5.0,
+          "high": 5.5,
           "market": 5.5,
           "directLow": null
         }
       },
       "nombreProducto": "Kricketot"
+    },
+    {
+      "productId": 608385,
+      "numero": "009/080",
+      "numeroNormalizado": "9",
+      "variantes": {
+        "1st Edition": {
+          "low": 10.0,
+          "mid": 10.0,
+          "high": 10.0,
+          "market": 5.99,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Kricketune"
     },
     {
       "productId": 608387,
@@ -297,7 +312,7 @@
           "low": 3.5,
           "mid": 5.5,
           "high": 6.95,
-          "market": 6.95,
+          "market": 3.67,
           "directLow": null
         }
       },
@@ -572,7 +587,7 @@
       "variantes": {
         "1st Edition Holofoil": {
           "low": 16.0,
-          "mid": 39.24,
+          "mid": 39.22,
           "high": 999.0,
           "market": 15.99,
           "directLow": null
@@ -1132,8 +1147,8 @@
       "numeroNormalizado": "8",
       "variantes": {
         "1st Edition Holofoil": {
-          "low": 25.39,
-          "mid": 25.39,
+          "low": 25.0,
+          "mid": 25.2,
           "high": 25.39,
           "market": null,
           "directLow": null
@@ -1463,8 +1478,8 @@
       "variantes": {
         "1st Edition Holofoil": {
           "low": 10.0,
-          "mid": 10.0,
-          "high": 10.0,
+          "mid": 15.0,
+          "high": 20.0,
           "market": null,
           "directLow": null
         }

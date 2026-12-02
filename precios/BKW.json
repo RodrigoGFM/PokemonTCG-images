@@ -1,8 +1,22 @@
 {
   "tcgdexSetId": "BKW",
   "tcgplayerGroupId": 23947,
-  "actualizado": "2026-12-01T10:07:41Z",
+  "actualizado": "2026-12-02T17:00:01Z",
   "cartas": [
+    {
+      "productId": 604960,
+      "numero": "012/018",
+      "numeroNormalizado": "12",
+      "variantes": {
+        "Normal": {
+          "low": 0.25,
+          "mid": 0.25,
+          "high": 0.25,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
     {
       "productId": 604961,
       "numero": "011/018",
@@ -65,8 +79,8 @@
       "numeroNormalizado": "14",
       "variantes": {
         "Normal": {
-          "low": 0.55,
-          "mid": 0.55,
+          "low": 0.25,
+          "mid": 0.4,
           "high": 0.55,
           "market": null,
           "directLow": null
@@ -107,10 +121,10 @@
       "numeroNormalizado": "8",
       "variantes": {
         "Holofoil": {
-          "low": 1.06,
+          "low": 3.59,
           "mid": 3.59,
-          "high": 3.59,
-          "market": 3.0,
+          "high": 12.0,
+          "market": 1.07,
           "directLow": null
         }
       }

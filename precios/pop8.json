@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "pop8",
   "tcgplayerGroupId": 1450,
-  "actualizado": "2026-12-01T10:06:37Z",
+  "actualizado": "2026-12-02T16:59:00Z",
   "cartas": [
     {
       "productId": 84100,
@@ -10,7 +10,7 @@
       "variantes": {
         "Normal": {
           "low": 2.99,
-          "mid": 5.99,
+          "mid": 6.0,
           "high": 61.99,
           "market": 6.31,
           "directLow": null
@@ -19,7 +19,7 @@
           "low": 3.07,
           "mid": 89.59,
           "high": 99.99,
-          "market": 3.07,
+          "market": 3.13,
           "directLow": null
         }
       }
@@ -52,9 +52,9 @@
       "variantes": {
         "Normal": {
           "low": 1.0,
-          "mid": 2.15,
+          "mid": 2.35,
           "high": 19.58,
-          "market": 4.23,
+          "market": 4.42,
           "directLow": null
         },
         "Reverse Holofoil": {
@@ -74,14 +74,14 @@
       "variantes": {
         "Normal": {
           "low": 0.34,
-          "mid": 0.66,
+          "mid": 0.67,
           "high": 19.58,
           "market": 0.68,
           "directLow": null
         },
         "Holofoil": {
-          "low": 5.42,
-          "mid": 7.5,
+          "low": 6.0,
+          "mid": 9.75,
           "high": 25.58,
           "market": 31.97,
           "directLow": null
@@ -95,14 +95,14 @@
       "variantes": {
         "Normal": {
           "low": 9.65,
-          "mid": 15.84,
+          "mid": 16.43,
           "high": 156.19,
           "market": 14.53,
           "directLow": null
         },
         "Holofoil": {
           "low": 13.42,
-          "mid": 29.06,
+          "mid": 23.99,
           "high": 213.02,
           "market": 20.76,
           "directLow": null
@@ -123,7 +123,7 @@
         },
         "Holofoil": {
           "low": 1.99,
-          "mid": 2.75,
+          "mid": 2.7,
           "high": 47.52,
           "market": 5.07,
           "directLow": null
@@ -137,7 +137,7 @@
       "variantes": {
         "Normal": {
           "low": 16.35,
-          "mid": 39.99,
+          "mid": 37.5,
           "high": 223.79,
           "market": 28.49,
           "directLow": null
@@ -164,9 +164,9 @@
           "directLow": null
         },
         "Holofoil": {
-          "low": 8.43,
-          "mid": 10.36,
-          "high": 13.65,
+          "low": 10.12,
+          "mid": 11.35,
+          "high": 14.46,
           "market": 14.46,
           "directLow": null
         }
@@ -179,9 +179,9 @@
       "variantes": {
         "Normal": {
           "low": 21.4,
-          "mid": 37.0,
+          "mid": 29.99,
           "high": 156.19,
-          "market": 22.39,
+          "market": 23.35,
           "directLow": null
         },
         "Holofoil": {
@@ -214,7 +214,7 @@
       "variantes": {
         "Normal": {
           "low": 11.67,
-          "mid": 16.27,
+          "mid": 16.99,
           "high": 146.98,
           "market": 18.07,
           "directLow": 146.98
@@ -231,12 +231,12 @@
           "mid": 6.67,
           "high": 96.95,
           "market": 6.04,
-          "directLow": 90.61
+          "directLow": 90.59
         },
         "Holofoil": {
           "low": 3.24,
           "mid": 6.27,
-          "high": 74.16,
+          "high": 71.34,
           "market": 6.64,
           "directLow": null
         }
@@ -249,7 +249,7 @@
       "variantes": {
         "Normal": {
           "low": 6.49,
-          "mid": 8.35,
+          "mid": 8.51,
           "high": 77.43,
           "market": 7.75,
           "directLow": null
@@ -263,7 +263,7 @@
       "variantes": {
         "Normal": {
           "low": 2.8,
-          "mid": 5.29,
+          "mid": 5.41,
           "high": 158.2,
           "market": 5.29,
           "directLow": 158.2
@@ -325,6 +325,21 @@
           "directLow": null
         }
       }
+    },
+    {
+      "productId": 616999,
+      "numero": "012/017",
+      "numeroNormalizado": "12",
+      "variantes": {
+        "Holofoil": {
+          "low": 50.0,
+          "mid": 50.0,
+          "high": 50.0,
+          "market": 59.99,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Chimchar (Cracked Ice Holo)"
     }
   ]
 }

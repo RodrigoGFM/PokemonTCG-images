@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "CP4",
   "tcgplayerGroupId": 23972,
-  "actualizado": "2026-12-01T10:07:46Z",
+  "actualizado": "2026-12-02T17:00:06Z",
   "cartas": [
     {
       "productId": 605498,
@@ -233,10 +233,10 @@
       "numeroNormalizado": "18",
       "variantes": {
         "Normal": {
-          "low": 1.77,
-          "mid": 1.99,
+          "low": 1.95,
+          "mid": 2.0,
           "high": 3.55,
-          "market": 1.97,
+          "market": 1.92,
           "directLow": null
         }
       }
@@ -331,7 +331,7 @@
       "numeroNormalizado": "25",
       "variantes": {
         "Normal": {
-          "low": 3.0,
+          "low": 2.99,
           "mid": 3.47,
           "high": 6.99,
           "market": 3.5,
@@ -662,13 +662,27 @@
       }
     },
     {
+      "productId": 605548,
+      "numero": "051/131",
+      "numeroNormalizado": "51",
+      "variantes": {
+        "Normal": {
+          "low": 299.99,
+          "mid": 299.99,
+          "high": 299.99,
+          "market": 49.99,
+          "directLow": null
+        }
+      }
+    },
+    {
       "productId": 605549,
       "numero": "052/131",
       "numeroNormalizado": "52",
       "variantes": {
         "Normal": {
-          "low": 135.0,
-          "mid": 142.5,
+          "low": 100.0,
+          "mid": 125.0,
           "high": 150.0,
           "market": null,
           "directLow": null
@@ -1493,7 +1507,7 @@
       "numeroNormalizado": "126",
       "variantes": {
         "Normal": {
-          "low": 3.75,
+          "low": 3.09,
           "mid": 3.99,
           "high": 4.0,
           "market": null,

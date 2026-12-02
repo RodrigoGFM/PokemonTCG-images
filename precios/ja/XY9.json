@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "XY9",
   "tcgplayerGroupId": 23927,
-  "actualizado": "2026-12-01T10:09:46Z",
+  "actualizado": "2026-12-02T17:02:06Z",
   "cartas": [
     {
       "productId": 604127,
@@ -73,8 +73,8 @@
         },
         "Unlimited": {
           "low": 3.0,
-          "mid": 3.38,
-          "high": 3.76,
+          "mid": 3.33,
+          "high": 3.66,
           "market": null,
           "directLow": null
         }
@@ -562,9 +562,9 @@
       "numeroNormalizado": "6",
       "variantes": {
         "Unlimited": {
-          "low": 4.04,
-          "mid": 4.04,
-          "high": 4.04,
+          "low": 3.88,
+          "mid": 3.88,
+          "high": 3.88,
           "market": null,
           "directLow": null
         },
@@ -673,10 +673,17 @@
       "numero": "053/080",
       "numeroNormalizado": "53",
       "variantes": {
+        "Unlimited": {
+          "low": 10.0,
+          "mid": 10.0,
+          "high": 10.0,
+          "market": null,
+          "directLow": null
+        },
         "1st Edition": {
           "low": 1.5,
-          "mid": 1.5,
-          "high": 1.5,
+          "mid": 1.74,
+          "high": 1.98,
           "market": 1.98,
           "directLow": null
         }

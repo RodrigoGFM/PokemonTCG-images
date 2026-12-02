@@ -35,6 +35,38 @@
       }
     },
     {
+      "productId": 98156,
+      "numero": "18",
+      "numeroNormalizado": "18",
+      "nombreProducto": "Metal Energy (#18)",
+      "manual": true,
+      "variantes": {
+        "Normal": {
+          "low": 4.99,
+          "mid": 4.99,
+          "high": 4.99,
+          "market": 4.99,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 98148,
+      "numero": "2",
+      "numeroNormalizado": "2",
+      "nombreProducto": "Metal Energy (#2)",
+      "manual": true,
+      "variantes": {
+        "Normal": {
+          "low": 4.99,
+          "mid": 4.99,
+          "high": 4.99,
+          "market": 4.99,
+          "directLow": null
+        }
+      }
+    },
+    {
       "productId": 98147,
       "numero": "1",
       "numeroNormalizado": "1",
@@ -90,8 +122,8 @@
       "manual": true,
       "variantes": {
         "Normal": {
-          "low": 8.73,
-          "mid": 19.37,
+          "low": 8.63,
+          "mid": 19.32,
           "high": 30.0,
           "market": 7.39,
           "directLow": null
@@ -179,22 +211,6 @@
       }
     },
     {
-      "productId": 98156,
-      "numero": "18",
-      "numeroNormalizado": "18",
-      "nombreProducto": "Metal Energy (#18)",
-      "manual": true,
-      "variantes": {
-        "Normal": {
-          "low": 4.99,
-          "mid": 4.99,
-          "high": 4.99,
-          "market": 4.99,
-          "directLow": null
-        }
-      }
-    },
-    {
       "productId": 98167,
       "numero": "19",
       "numeroNormalizado": "19",
@@ -206,22 +222,6 @@
           "mid": 0.4,
           "high": 19.64,
           "market": 0.4,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 98148,
-      "numero": "2",
-      "numeroNormalizado": "2",
-      "nombreProducto": "Metal Energy (#2)",
-      "manual": true,
-      "variantes": {
-        "Normal": {
-          "low": 4.99,
-          "mid": 4.99,
-          "high": 4.99,
-          "market": 4.99,
           "directLow": null
         }
       }
@@ -251,7 +251,7 @@
       "variantes": {
         "Normal": {
           "low": 2.25,
-          "mid": 2.93,
+          "mid": 3.2,
           "high": 19.58,
           "market": 0.65,
           "directLow": null
@@ -267,7 +267,7 @@
       "variantes": {
         "Normal": {
           "low": 0.5,
-          "mid": 3.25,
+          "mid": 3.99,
           "high": 79.22,
           "market": 0.23,
           "directLow": null
@@ -347,7 +347,7 @@
       "variantes": {
         "Normal": {
           "low": 0.94,
-          "mid": 1.49,
+          "mid": 1.47,
           "high": 27.68,
           "market": 1.5,
           "directLow": null
@@ -379,7 +379,7 @@
       "variantes": {
         "Holofoil": {
           "low": 0.4,
-          "mid": 1.08,
+          "mid": 1.22,
           "high": 19.58,
           "market": 1.39,
           "directLow": null
@@ -395,7 +395,7 @@
       "variantes": {
         "Normal": {
           "low": 0.4,
-          "mid": 1.12,
+          "mid": 0.99,
           "high": 26.28,
           "market": 0.49,
           "directLow": null
@@ -483,5 +483,5 @@
       }
     }
   ],
-  "actualizado": "2026-12-01T10:09:52Z"
+  "actualizado": "2026-12-02T17:02:13Z"
 }
