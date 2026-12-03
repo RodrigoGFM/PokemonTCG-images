@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SB",
   "tcgplayerGroupId": 23863,
-  "actualizado": "2026-12-02T17:00:45Z",
+  "actualizado": "2026-12-03T21:09:39Z",
   "cartas": [
     {
       "productId": 596090,
@@ -136,7 +136,7 @@
       "variantes": {
         "Normal": {
           "low": 1.5,
-          "mid": 1.9,
+          "mid": 1.95,
           "high": 2.99,
           "market": 2.0,
           "directLow": null
@@ -164,7 +164,7 @@
       "variantes": {
         "Normal": {
           "low": 0.5,
-          "mid": 0.99,
+          "mid": 0.75,
           "high": 1.0,
           "market": null,
           "directLow": null
@@ -209,20 +209,6 @@
           "mid": 1.5,
           "high": 1.99,
           "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 596105,
-      "numero": "020/024",
-      "numeroNormalizado": "20",
-      "variantes": {
-        "Normal": {
-          "low": 2.99,
-          "mid": 2.99,
-          "high": 2.99,
-          "market": 2.99,
           "directLow": null
         }
       }
