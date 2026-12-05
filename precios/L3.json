@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "L3",
   "tcgplayerGroupId": 24024,
-  "actualizado": "2026-12-04T10:48:24Z",
+  "actualizado": "2026-12-05T03:02:51Z",
   "cartas": [
     {
       "productId": 608377,
@@ -114,8 +114,8 @@
       "numeroNormalizado": "8",
       "variantes": {
         "1st Edition": {
-          "low": 3.0,
-          "mid": 4.75,
+          "low": 4.0,
+          "mid": 5.0,
           "high": 5.5,
           "market": 5.5,
           "directLow": null
@@ -279,7 +279,7 @@
       "numeroNormalizado": "20",
       "variantes": {
         "1st Edition": {
-          "low": 3.0,
+          "low": 1.0,
           "mid": 3.0,
           "high": 4.0,
           "market": 1.5,
@@ -436,7 +436,7 @@
       "numeroNormalizado": "31",
       "variantes": {
         "1st Edition": {
-          "low": 2.99,
+          "low": 2.69,
           "mid": 2.99,
           "high": 3.0,
           "market": 3.15,
@@ -542,7 +542,7 @@
       "variantes": {
         "1st Edition": {
           "low": 2.0,
-          "mid": 3.49,
+          "mid": 3.25,
           "high": 4.95,
           "market": 5.0,
           "directLow": null
@@ -587,9 +587,9 @@
       "variantes": {
         "1st Edition Holofoil": {
           "low": 19.99,
-          "mid": 39.6,
+          "mid": 39.59,
           "high": 999.0,
-          "market": 16.27,
+          "market": 16.34,
           "directLow": null
         }
       },
@@ -706,8 +706,8 @@
       "numeroNormalizado": "49",
       "variantes": {
         "1st Edition Holofoil": {
-          "low": 34.99,
-          "mid": 35.65,
+          "low": 7.0,
+          "mid": 34.99,
           "high": 36.3,
           "market": 7.0,
           "directLow": null
@@ -826,14 +826,29 @@
       "numeroNormalizado": "58",
       "variantes": {
         "1st Edition": {
-          "low": 2.0,
-          "mid": 2.0,
+          "low": 1.0,
+          "mid": 1.5,
           "high": 2.0,
           "market": 2.25,
           "directLow": null
         }
       },
       "nombreProducto": "Pidgey"
+    },
+    {
+      "productId": 608435,
+      "numero": "059/080",
+      "numeroNormalizado": "59",
+      "variantes": {
+        "1st Edition": {
+          "low": 4.0,
+          "mid": 4.0,
+          "high": 4.0,
+          "market": 4.7,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Pidgeotto"
     },
     {
       "productId": 608436,
@@ -918,7 +933,7 @@
         "1st Edition": {
           "low": 1.99,
           "mid": 2.0,
-          "high": 3.29,
+          "high": 4.0,
           "market": 5.0,
           "directLow": null
         }

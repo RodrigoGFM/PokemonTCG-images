@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SML",
   "tcgplayerGroupId": 23870,
-  "actualizado": "2026-12-04T10:49:33Z",
+  "actualizado": "2026-12-05T03:03:59Z",
   "cartas": [
     {
       "productId": 596466,
@@ -354,6 +354,20 @@
       }
     },
     {
+      "productId": 596495,
+      "numero": "013/051",
+      "numeroNormalizado": "13",
+      "variantes": {
+        "Normal": {
+          "low": 38.37,
+          "mid": 38.37,
+          "high": 38.37,
+          "market": 40.0,
+          "directLow": null
+        }
+      }
+    },
+    {
       "productId": 596496,
       "numero": "014/051",
       "numeroNormalizado": "14",
@@ -419,20 +433,6 @@
           "mid": 5.45,
           "high": 8.0,
           "market": 10.0,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 596505,
-      "numero": "026/051",
-      "numeroNormalizado": "26",
-      "variantes": {
-        "Normal": {
-          "low": 44.99,
-          "mid": 44.99,
-          "high": 44.99,
-          "market": 37.5,
           "directLow": null
         }
       }

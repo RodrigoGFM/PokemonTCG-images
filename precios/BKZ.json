@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "BKZ",
   "tcgplayerGroupId": 23936,
-  "actualizado": "2026-12-04T10:48:16Z",
+  "actualizado": "2026-12-05T03:02:42Z",
   "cartas": [
     {
       "productId": 604697,
@@ -66,7 +66,7 @@
       "variantes": {
         "Normal": {
           "low": 10.0,
-          "mid": 15.0,
+          "mid": 10.0,
           "high": 20.0,
           "market": 3.0,
           "directLow": null
@@ -121,8 +121,8 @@
       "numeroNormalizado": "4",
       "variantes": {
         "Normal": {
-          "low": 3.29,
-          "mid": 3.48,
+          "low": 3.25,
+          "mid": 3.39,
           "high": 3.75,
           "market": 2.0,
           "directLow": null
@@ -163,8 +163,8 @@
       "numeroNormalizado": "8",
       "variantes": {
         "Normal": {
-          "low": 1.0,
-          "mid": 1.5,
+          "low": 1.5,
+          "mid": 2.0,
           "high": 2.0,
           "market": null,
           "directLow": null
@@ -206,8 +206,22 @@
       "variantes": {
         "Normal": {
           "low": 2.0,
-          "mid": 2.0,
-          "high": 2.0,
+          "mid": 2.5,
+          "high": 3.0,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 604712,
+      "numero": "014/018",
+      "numeroNormalizado": "14",
+      "variantes": {
+        "Normal": {
+          "low": 3.0,
+          "mid": 3.0,
+          "high": 3.0,
           "market": null,
           "directLow": null
         }

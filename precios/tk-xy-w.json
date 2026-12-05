@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "tk-xy-w",
   "tcgplayerGroupId": 1533,
-  "actualizado": "2026-12-04T10:50:21Z",
+  "actualizado": "2026-12-05T03:04:46Z",
   "cartas": [
     {
       "productId": 98147,
@@ -9,7 +9,7 @@
       "numeroNormalizado": "1",
       "variantes": {
         "Normal": {
-          "low": 3.58,
+          "low": 3.75,
           "mid": 4.59,
           "high": 47.4,
           "market": 3.77,
@@ -99,8 +99,8 @@
       "numeroNormalizado": "4",
       "variantes": {
         "Normal": {
-          "low": 0.4,
-          "mid": 1.12,
+          "low": 0.41,
+          "mid": 1.25,
           "high": 26.26,
           "market": 0.49,
           "directLow": null
@@ -124,6 +124,21 @@
       "nombreProducto": "Honedge (#11)"
     },
     {
+      "productId": 98161,
+      "numero": "12/30",
+      "numeroNormalizado": "12",
+      "variantes": {
+        "Normal": {
+          "low": 8.34,
+          "mid": 8.34,
+          "high": 8.34,
+          "market": 7.65,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Bidoof"
+    },
+    {
       "productId": 98162,
       "numero": "13/30",
       "numeroNormalizado": "13",
@@ -144,8 +159,8 @@
       "numeroNormalizado": "14",
       "variantes": {
         "Normal": {
-          "low": 1.99,
-          "mid": 14.99,
+          "low": 4.04,
+          "mid": 15.0,
           "high": 71.59,
           "market": 2.0,
           "directLow": null
@@ -192,7 +207,7 @@
           "low": 0.2,
           "mid": 0.6,
           "high": 15.0,
-          "market": 0.6,
+          "market": 0.2,
           "directLow": null
         }
       },
@@ -205,7 +220,7 @@
       "variantes": {
         "Normal": {
           "low": 0.25,
-          "mid": 0.4,
+          "mid": 0.39,
           "high": 19.62,
           "market": 0.4,
           "directLow": null
@@ -234,7 +249,7 @@
       "numeroNormalizado": "21",
       "variantes": {
         "Normal": {
-          "low": 2.0,
+          "low": 2.2,
           "mid": 2.56,
           "high": 19.56,
           "market": 0.65,
@@ -250,7 +265,7 @@
       "variantes": {
         "Normal": {
           "low": 0.5,
-          "mid": 9.5,
+          "mid": 15.0,
           "high": 79.2,
           "market": 0.23,
           "directLow": null
@@ -265,7 +280,7 @@
       "variantes": {
         "Normal": {
           "low": 1.99,
-          "mid": 2.29,
+          "mid": 2.19,
           "high": 32.54,
           "market": 1.99,
           "directLow": null
@@ -309,7 +324,7 @@
       "numeroNormalizado": "27",
       "variantes": {
         "Normal": {
-          "low": 1.42,
+          "low": 1.5,
           "mid": 2.58,
           "high": 38.64,
           "market": 1.5,
@@ -325,7 +340,7 @@
       "variantes": {
         "Normal": {
           "low": 0.94,
-          "mid": 1.47,
+          "mid": 1.46,
           "high": 27.66,
           "market": 1.5,
           "directLow": null
@@ -340,7 +355,7 @@
       "variantes": {
         "Holofoil": {
           "low": 0.4,
-          "mid": 1.22,
+          "mid": 1.08,
           "high": 19.56,
           "market": 1.39,
           "directLow": null
@@ -354,8 +369,8 @@
       "numeroNormalizado": "1",
       "variantes": {
         "Normal": {
-          "low": 2.79,
-          "mid": 15.0,
+          "low": 2.8,
+          "mid": 15.49,
           "high": 54.97,
           "market": 5.0,
           "directLow": null
@@ -369,8 +384,8 @@
       "numeroNormalizado": "2",
       "variantes": {
         "Normal": {
-          "low": 0.8,
-          "mid": 2.97,
+          "low": 1.8,
+          "mid": 4.0,
           "high": 37.53,
           "market": 3.8,
           "directLow": null
@@ -460,7 +475,7 @@
       "variantes": {
         "Normal": {
           "low": 1.5,
-          "mid": 1.98,
+          "mid": 1.82,
           "high": 29.05,
           "market": 1.82,
           "directLow": null
@@ -504,8 +519,8 @@
       "numeroNormalizado": "14",
       "variantes": {
         "Normal": {
-          "low": 6.33,
-          "mid": 7.27,
+          "low": 6.96,
+          "mid": 13.48,
           "high": 19.99,
           "market": 6.57,
           "directLow": null
@@ -594,8 +609,8 @@
       "numeroNormalizado": "23",
       "variantes": {
         "Normal": {
-          "low": 2.99,
-          "mid": 5.44,
+          "low": 4.4,
+          "mid": 6.03,
           "high": 60.56,
           "market": 5.95,
           "directLow": null
@@ -610,7 +625,7 @@
       "variantes": {
         "Normal": {
           "low": 0.94,
-          "mid": 2.07,
+          "mid": 2.24,
           "high": 42.94,
           "market": 1.06,
           "directLow": null
@@ -657,7 +672,7 @@
           "low": 5.79,
           "mid": 19.0,
           "high": 19.62,
-          "market": 6.21,
+          "market": 6.49,
           "directLow": null
         }
       },
@@ -692,22 +707,6 @@
         }
       },
       "nombreProducto": "Wigglytuff (#30 Holo)"
-    },
-    {
-      "productId": 98192,
-      "numero": "12",
-      "numeroNormalizado": "12",
-      "nombreProducto": "Jigglypuff (#12)",
-      "manual": true,
-      "variantes": {
-        "Normal": {
-          "low": 17.5,
-          "mid": 17.5,
-          "high": 17.5,
-          "market": 17.5,
-          "directLow": null
-        }
-      }
     },
     {
       "productId": 98182,

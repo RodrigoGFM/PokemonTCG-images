@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SVHK",
   "tcgplayerGroupId": 23810,
-  "actualizado": "2026-12-04T10:50:01Z",
+  "actualizado": "2026-12-05T03:04:27Z",
   "cartas": [
     {
       "productId": 588699,
@@ -12,6 +12,20 @@
           "low": 4.99,
           "mid": 5.62,
           "high": 6.5,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 588702,
+      "numero": "007/053",
+      "numeroNormalizado": "7",
+      "variantes": {
+        "Normal": {
+          "low": 0.09,
+          "mid": 0.09,
+          "high": 0.09,
           "market": null,
           "directLow": null
         }
@@ -446,7 +460,7 @@
           "low": 0.79,
           "mid": 0.98,
           "high": 1.0,
-          "market": 0.9,
+          "market": 0.79,
           "directLow": null
         }
       }
