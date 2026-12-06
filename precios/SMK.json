@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SMK",
   "tcgplayerGroupId": 23872,
-  "actualizado": "2026-12-05T03:03:58Z",
+  "actualizado": "2026-12-06T02:38:57Z",
   "cartas": [
     {
       "productId": 596570,
@@ -247,10 +247,10 @@
       "numeroNormalizado": "22",
       "variantes": {
         "Normal": {
-          "low": 0.05,
-          "mid": 0.4,
+          "low": 0.4,
+          "mid": 3.2,
           "high": 6.0,
-          "market": null,
+          "market": 0.05,
           "directLow": null
         }
       }
@@ -320,20 +320,6 @@
           "low": 2.49,
           "mid": 13.75,
           "high": 25.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 596597,
-      "numero": "029/031",
-      "numeroNormalizado": "29",
-      "variantes": {
-        "Normal": {
-          "low": 0.4,
-          "mid": 0.4,
-          "high": 0.4,
           "market": null,
           "directLow": null
         }

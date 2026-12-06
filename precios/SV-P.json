@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SV-P",
   "tcgplayerGroupId": 23779,
-  "actualizado": "2026-12-05T03:04:07Z",
+  "actualizado": "2026-12-06T02:39:06Z",
   "cartas": [
     {
       "productId": 587758,
@@ -80,7 +80,7 @@
       "variantes": {
         "Holofoil": {
           "low": 0.12,
-          "mid": 0.29,
+          "mid": 0.3,
           "high": 5.0,
           "market": 0.26,
           "directLow": null
@@ -235,7 +235,7 @@
         "Normal": {
           "low": 7.0,
           "mid": 7.7,
-          "high": 10.08,
+          "high": 9.24,
           "market": 8.4,
           "directLow": null
         }
@@ -354,6 +354,20 @@
       }
     },
     {
+      "productId": 587791,
+      "numero": "034/SV-P",
+      "numeroNormalizado": "34",
+      "variantes": {
+        "Holofoil": {
+          "low": 12.0,
+          "mid": 12.0,
+          "high": 12.0,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
       "productId": 587792,
       "numero": "035/SV-P",
       "numeroNormalizado": "35",
@@ -460,7 +474,7 @@
           "low": 2.75,
           "mid": 4.0,
           "high": 4.06,
-          "market": 3.69,
+          "market": 3.58,
           "directLow": null
         }
       }
@@ -587,7 +601,7 @@
           "low": 4.39,
           "mid": 5.91,
           "high": 9.0,
-          "market": 4.75,
+          "market": 4.78,
           "directLow": null
         }
       }
@@ -613,7 +627,7 @@
       "variantes": {
         "Holofoil": {
           "low": 89.0,
-          "mid": 97.64,
+          "mid": 95.28,
           "high": 190.0,
           "market": 92.08,
           "directLow": null
@@ -640,9 +654,9 @@
       "numeroNormalizado": "64",
       "variantes": {
         "Holofoil": {
-          "low": 79.97,
-          "mid": 98.98,
-          "high": 1116.27,
+          "low": 74.99,
+          "mid": 92.5,
+          "high": 1105.1,
           "market": 86.2,
           "directLow": null
         }
@@ -657,7 +671,7 @@
           "low": 82.99,
           "mid": 95.75,
           "high": 1249.99,
-          "market": 92.3,
+          "market": 92.09,
           "directLow": null
         }
       }
@@ -671,7 +685,7 @@
           "low": 95.99,
           "mid": 100.64,
           "high": 149.99,
-          "market": 101.28,
+          "market": 101.27,
           "directLow": null
         }
       }
@@ -682,10 +696,10 @@
       "numeroNormalizado": "67",
       "variantes": {
         "Holofoil": {
-          "low": 174.0,
+          "low": 183.0,
           "mid": 242.0,
-          "high": 2517.86,
-          "market": 212.09,
+          "high": 2492.68,
+          "market": 209.73,
           "directLow": null
         }
       }
@@ -698,7 +712,7 @@
         "Holofoil": {
           "low": 70.0,
           "mid": 89.89,
-          "high": 1013.41,
+          "high": 1003.27,
           "market": 80.02,
           "directLow": null
         }
@@ -724,10 +738,10 @@
       "numeroNormalizado": "70",
       "variantes": {
         "Holofoil": {
-          "low": 94.0,
-          "mid": 102.39,
-          "high": 1104.42,
-          "market": 102.39,
+          "low": 89.99,
+          "mid": 99.99,
+          "high": 1093.37,
+          "market": 102.55,
           "directLow": null
         }
       }
@@ -906,9 +920,9 @@
       "numeroNormalizado": "88",
       "variantes": {
         "Holofoil": {
-          "low": 4.73,
-          "mid": 5.25,
-          "high": 5.99,
+          "low": 5.25,
+          "mid": 5.99,
+          "high": 6.5,
           "market": 5.25,
           "directLow": null
         }
@@ -1032,10 +1046,10 @@
       "numeroNormalizado": "98",
       "variantes": {
         "Holofoil": {
-          "low": 233.0,
-          "mid": 259.47,
+          "low": 231.69,
+          "mid": 262.0,
           "high": 500.0,
-          "market": 256.93,
+          "market": 255.92,
           "directLow": null
         }
       }
@@ -1091,7 +1105,7 @@
           "low": 5.77,
           "mid": 6.17,
           "high": 9.0,
-          "market": 5.87,
+          "market": 5.93,
           "directLow": null
         }
       }
@@ -1158,14 +1172,13 @@
       "numeroNormalizado": "120",
       "variantes": {
         "Normal": {
-          "low": 6.75,
-          "mid": 11.0,
+          "low": 6.58,
+          "mid": 10.93,
           "high": 35.99,
           "market": 8.95,
           "directLow": null
         }
-      },
-      "nombreProducto": "Pikachu - 120/SV-P"
+      }
     },
     {
       "productId": 587871,
@@ -1216,7 +1229,7 @@
       "variantes": {
         "Holofoil": {
           "low": 7.0,
-          "mid": 7.74,
+          "mid": 7.47,
           "high": 22.0,
           "market": 7.21,
           "directLow": null
@@ -1379,7 +1392,7 @@
     },
     {
       "productId": 587888,
-      "numero": "139/S-P",
+      "numero": "139/SV-P",
       "numeroNormalizado": "139",
       "variantes": {
         "Normal": {
@@ -1398,9 +1411,9 @@
       "variantes": {
         "Holofoil": {
           "low": 2.8,
-          "mid": 3.93,
+          "mid": 3.99,
           "high": 5.1,
-          "market": 3.45,
+          "market": 3.49,
           "directLow": null
         }
       }
@@ -1638,7 +1651,7 @@
           "low": 8.0,
           "mid": 10.0,
           "high": 18.99,
-          "market": 10.0,
+          "market": 10.13,
           "directLow": null
         }
       }
@@ -1650,7 +1663,7 @@
       "variantes": {
         "Normal": {
           "low": 2.0,
-          "mid": 2.49,
+          "mid": 2.74,
           "high": 3.66,
           "market": 2.24,
           "directLow": null
@@ -1803,8 +1816,8 @@
       "numeroNormalizado": "216",
       "variantes": {
         "Holofoil": {
-          "low": 6.59,
-          "mid": 8.12,
+          "low": 5.0,
+          "mid": 7.98,
           "high": 9.74,
           "market": 8.66,
           "directLow": null
@@ -1832,7 +1845,7 @@
       "variantes": {
         "Holofoil": {
           "low": 21.29,
-          "mid": 35.93,
+          "mid": 35.63,
           "high": 99.67,
           "market": 35.63,
           "directLow": null
@@ -1846,9 +1859,9 @@
       "variantes": {
         "Holofoil": {
           "low": 5.48,
-          "mid": 9.67,
+          "mid": 9.71,
           "high": 70.0,
-          "market": 7.07,
+          "market": 7.06,
           "directLow": null
         }
       }
@@ -1876,7 +1889,7 @@
           "low": 1.2,
           "mid": 2.04,
           "high": 7.5,
-          "market": 1.89,
+          "market": 1.86,
           "directLow": null
         }
       }
@@ -1888,7 +1901,7 @@
       "variantes": {
         "Normal": {
           "low": 0.5,
-          "mid": 0.96,
+          "mid": 0.99,
           "high": 6.99,
           "market": 0.65,
           "directLow": null
@@ -1918,7 +1931,7 @@
           "low": 13.7,
           "mid": 15.11,
           "high": 20.0,
-          "market": 15.03,
+          "market": 14.91,
           "directLow": null
         }
       }
@@ -1972,7 +1985,7 @@
       "variantes": {
         "Holofoil": {
           "low": 67.37,
-          "mid": 85.0,
+          "mid": 80.0,
           "high": 224.98,
           "market": 67.37,
           "directLow": null
@@ -1985,8 +1998,8 @@
       "numeroNormalizado": "260",
       "variantes": {
         "Holofoil": {
-          "low": 76.98,
-          "mid": 102.0,
+          "low": 77.46,
+          "mid": 98.59,
           "high": 299.99,
           "market": 96.83,
           "directLow": null
@@ -1999,10 +2012,10 @@
       "numeroNormalizado": "261",
       "variantes": {
         "Holofoil": {
-          "low": 120.0,
-          "mid": 125.25,
+          "low": 119.0,
+          "mid": 124.85,
           "high": 419.98,
-          "market": 153.91,
+          "market": 151.81,
           "directLow": null
         }
       }
@@ -2030,7 +2043,7 @@
           "low": 1.5,
           "mid": 2.41,
           "high": 4.49,
-          "market": 2.41,
+          "market": 2.32,
           "directLow": null
         }
       }
@@ -2055,10 +2068,10 @@
       "numeroNormalizado": "289",
       "variantes": {
         "Holofoil": {
-          "low": 88.99,
+          "low": 89.0,
           "mid": 98.5,
           "high": 152.0,
-          "market": 128.66,
+          "market": 124.96,
           "directLow": null
         }
       }
@@ -2070,7 +2083,7 @@
       "variantes": {
         "Holofoil": {
           "low": 30.0,
-          "mid": 35.0,
+          "mid": 34.99,
           "high": 57.67,
           "market": 34.1,
           "directLow": null
@@ -2121,8 +2134,8 @@
     },
     {
       "productId": 680962,
-      "numero": "120/SV-P",
-      "numeroNormalizado": "120",
+      "numero": "291/SV-P",
+      "numeroNormalizado": "291",
       "variantes": {
         "Normal": {
           "low": 6.99,
@@ -2131,8 +2144,7 @@
           "market": 11.73,
           "directLow": null
         }
-      },
-      "nombreProducto": "Pikachu - 291/SV-P"
+      }
     },
     {
       "productId": 683008,
