@@ -1,0 +1,56 @@
+name: Publicar imágenes en Cloudflare R2
+
+# Copia las imágenes que usa la app (data/, Pokedex/, trainers/) al bucket deckndex-media de
+# Cloudflare R2, que se sirve en https://cdn.deckndex.app. Este repositorio sigue siendo el
+# original: R2 es la copia publicada. Corre cuando cambian las imágenes y se puede correr a mano.
+#
+# Necesita los secrets R2_ACCESS_KEY_ID y R2_SECRET_ACCESS_KEY (un token de R2 con permiso de
+# lectura y escritura de objetos). Sin ellos, el paso de subida se salta y la corrida no falla.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "Pokedex/**"
+      - "trainers/**"
+  workflow_dispatch: {}
+
+concurrency:
+  group: r2-media
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    env:
+      RCLONE_CONFIG_R2_TYPE: s3
+      RCLONE_CONFIG_R2_PROVIDER: Cloudflare
+      RCLONE_CONFIG_R2_ENDPOINT: https://d8f3ef8776712c0beafee5f1d0e73e71.r2.cloudflarestorage.com
+      RCLONE_CONFIG_R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      RCLONE_CONFIG_R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      RCLONE_CONFIG_R2_NO_CHECK_BUCKET: "true"
+    steps:
+      - name: Descargar las imágenes
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            data
+            Pokedex
+            trainers
+          sparse-checkout-cone-mode: true
+
+      - name: Instalar rclone
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq rclone
+
+      - name: Subir a R2
+        run: |
+          if [ -z "$RCLONE_CONFIG_R2_ACCESS_KEY_ID" ]; then
+            echo "Faltan los secrets de R2; no se sube nada."
+            exit 0
+          fi
+          # --checksum: compara por MD5, porque el checkout le pone fecha nueva a todos los archivos.
+          for carpeta in data Pokedex trainers; do
+            rclone sync "$carpeta" "r2:deckndex-media/$carpeta" \
+              --checksum --transfers 16 --stats-one-line --stats 30s \
+              --header-upload "Cache-Control: public, max-age=86400"
+          done
