@@ -1,6 +1,6 @@
 name: Publicar imágenes en Cloudflare R2
 
-# Copia las imágenes que usa la app (data/, Pokedex/, trainers/) al bucket deckndex-media de
+# Copia las imágenes que usa la app (data/, Pokedex/, trainers/, externas/) al bucket deckndex-media de
 # Cloudflare R2, que se sirve en https://cdn.deckndex.app. Este repositorio sigue siendo el
 # original: R2 es la copia publicada. Corre cuando cambian las imágenes y se puede correr a mano.
 #
@@ -13,6 +13,7 @@ on:
       - "data/**"
       - "Pokedex/**"
       - "trainers/**"
+      - "externas/**"
   workflow_dispatch: {}
 
 concurrency:
@@ -37,6 +38,7 @@ jobs:
             data
             Pokedex
             trainers
+            externas
           sparse-checkout-cone-mode: true
 
       - name: Instalar rclone
@@ -52,7 +54,7 @@ jobs:
             exit 0
           fi
           # --checksum: compara por MD5, porque el checkout le pone fecha nueva a todos los archivos.
-          for carpeta in data Pokedex trainers; do
+          for carpeta in data Pokedex trainers externas; do
             rclone sync "$carpeta" "r2:deckndex-media/$carpeta" \
               --checksum --transfers 16 --stats-one-line --stats 30s \
               --header-upload "Cache-Control: public, max-age=86400"

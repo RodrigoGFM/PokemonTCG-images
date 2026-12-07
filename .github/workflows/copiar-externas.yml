@@ -1,0 +1,65 @@
+name: Copiar imágenes externas
+
+# Baja a externas/ las imágenes de Bulbagarden y WikiDex que usa la app (externas/lista.txt),
+# las commitea y las sube a Cloudflare R2 (https://cdn.deckndex.app/externas/). Corre al cambiar
+# la lista y se puede correr a mano; solo baja las que faltan.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "externas/lista.txt"
+      - "scripts/copiar_externas.py"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: r2-media
+  cancel-in-progress: false
+
+jobs:
+  copiar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            externas
+          sparse-checkout-cone-mode: true
+
+      - name: Bajar las que faltan
+        run: python3 scripts/copiar_externas.py
+
+      - name: Commitear (si hay nuevas)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add --sparse externas
+          if git diff --cached --quiet; then
+            echo "Sin imágenes nuevas."
+          else
+            git commit -q -m "Copiar imágenes externas $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Instalar rclone
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq rclone
+
+      - name: Subir a R2
+        env:
+          RCLONE_CONFIG_R2_TYPE: s3
+          RCLONE_CONFIG_R2_PROVIDER: Cloudflare
+          RCLONE_CONFIG_R2_ENDPOINT: https://d8f3ef8776712c0beafee5f1d0e73e71.r2.cloudflarestorage.com
+          RCLONE_CONFIG_R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          RCLONE_CONFIG_R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          RCLONE_CONFIG_R2_NO_CHECK_BUCKET: "true"
+        run: |
+          export RCLONE_CONFIG_R2_ACCESS_KEY_ID="$(printf '%s' "$RCLONE_CONFIG_R2_ACCESS_KEY_ID" | tr -d '[:space:]')"
+          export RCLONE_CONFIG_R2_SECRET_ACCESS_KEY="$(printf '%s' "$RCLONE_CONFIG_R2_SECRET_ACCESS_KEY" | tr -d '[:space:]')"
+          if [ -z "$RCLONE_CONFIG_R2_ACCESS_KEY_ID" ]; then echo "Faltan los secrets de R2."; exit 0; fi
+          rclone copy externas "r2:deckndex-media/externas" --exclude lista.txt \
+            --checksum --transfers 16 --stats-one-line --stats 30s \
+            --header-upload "Cache-Control: public, max-age=86400"
