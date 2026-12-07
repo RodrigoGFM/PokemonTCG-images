@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "tk-xy-w",
   "tcgplayerGroupId": 1533,
-  "actualizado": "2026-12-06T02:39:48Z",
+  "actualizado": "2026-12-07T02:51:29Z",
   "cartas": [
     {
       "productId": 98147,
@@ -24,8 +24,8 @@
       "numeroNormalizado": "5",
       "variantes": {
         "Normal": {
-          "low": 0.7,
-          "mid": 2.85,
+          "low": 0.75,
+          "mid": 0.75,
           "high": 4.99,
           "market": null,
           "directLow": null
@@ -42,7 +42,7 @@
           "low": 0.21,
           "mid": 0.21,
           "high": 0.21,
-          "market": 0.22,
+          "market": 0.23,
           "directLow": null
         }
       },
@@ -54,8 +54,8 @@
       "numeroNormalizado": "9",
       "variantes": {
         "Normal": {
-          "low": 0.1,
-          "mid": 2.55,
+          "low": 4.99,
+          "mid": 4.99,
           "high": 4.99,
           "market": 1.0,
           "directLow": null
@@ -64,28 +64,13 @@
       "nombreProducto": "Metal Energy (#9)"
     },
     {
-      "productId": 98155,
-      "numero": "10/30",
-      "numeroNormalizado": "10",
-      "variantes": {
-        "Normal": {
-          "low": 0.7,
-          "mid": 0.7,
-          "high": 0.7,
-          "market": 4.99,
-          "directLow": null
-        }
-      },
-      "nombreProducto": "Metal Energy (#10)"
-    },
-    {
       "productId": 98158,
       "numero": "24/30",
       "numeroNormalizado": "24",
       "variantes": {
         "Normal": {
-          "low": 0.07,
-          "mid": 2.53,
+          "low": 4.99,
+          "mid": 4.99,
           "high": 4.99,
           "market": 2.5,
           "directLow": null
@@ -129,9 +114,9 @@
       "numeroNormalizado": "12",
       "variantes": {
         "Normal": {
-          "low": 8.25,
-          "mid": 8.25,
-          "high": 8.25,
+          "low": 8.16,
+          "mid": 8.16,
+          "high": 8.16,
           "market": 7.65,
           "directLow": null
         }
@@ -207,7 +192,7 @@
           "low": 0.2,
           "mid": 0.6,
           "high": 15.0,
-          "market": 0.2,
+          "market": 0.6,
           "directLow": null
         }
       },
@@ -249,8 +234,8 @@
       "numeroNormalizado": "21",
       "variantes": {
         "Normal": {
-          "low": 2.0,
-          "mid": 2.57,
+          "low": 2.2,
+          "mid": 2.56,
           "high": 19.56,
           "market": 0.65,
           "directLow": null
@@ -280,7 +265,7 @@
       "variantes": {
         "Normal": {
           "low": 1.99,
-          "mid": 2.19,
+          "mid": 2.29,
           "high": 32.54,
           "market": 1.99,
           "directLow": null
@@ -340,7 +325,7 @@
       "variantes": {
         "Normal": {
           "low": 0.94,
-          "mid": 1.46,
+          "mid": 1.47,
           "high": 27.66,
           "market": 1.5,
           "directLow": null
@@ -355,7 +340,7 @@
       "variantes": {
         "Holofoil": {
           "low": 0.4,
-          "mid": 1.22,
+          "mid": 1.08,
           "high": 19.56,
           "market": 1.39,
           "directLow": null
@@ -625,7 +610,7 @@
       "variantes": {
         "Normal": {
           "low": 0.94,
-          "mid": 2.24,
+          "mid": 2.07,
           "high": 42.94,
           "market": 1.06,
           "directLow": null
