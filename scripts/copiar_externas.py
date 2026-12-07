@@ -2,8 +2,9 @@
 Copia a externas/ las imágenes de otros sitios que usa la app (lista en externas/lista.txt), con la
 misma ruta que en el sitio original, para servirlas desde https://cdn.deckndex.app/externas/:
 
-  https://archives.bulbagarden.net/media/upload/<ruta>          -> externas/bulbagarden/<ruta>
   https://images.wikidexcdn.net/mwuploads/wikidex/<ruta>        -> externas/wikidex/<ruta>
+
+Bulbagarden no se copia: responde 403 a las descargas automáticas, y la app las sigue enlazando.
 
 Solo baja las que faltan, de a una y despacio (no es una descarga masiva del sitio: son las
 imágenes que la app ya mostraba enlazándolas directo). Los nombres se guardan sin codificar
@@ -18,7 +19,6 @@ import urllib.request
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LISTA = os.path.join(RAIZ, "externas", "lista.txt")
 ORIGENES = {
-    "https://archives.bulbagarden.net/media/upload/": "bulbagarden",
     "https://images.wikidexcdn.net/mwuploads/wikidex/": "wikidex",
 }
 AGENTE = "DeckAndDex-copia/1.0 (+https://deckndex.app)"

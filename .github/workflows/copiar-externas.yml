@@ -1,6 +1,8 @@
 name: Copiar imágenes externas
 
-# Baja a externas/ las imágenes de Bulbagarden y WikiDex que usa la app (externas/lista.txt),
+# (Bulbagarden responde 403 a las descargas automáticas: sus imágenes no se copian.)
+
+# Baja a externas/ las imágenes de WikiDex que usa la app (externas/lista.txt),
 # las commitea y las sube a Cloudflare R2 (https://cdn.deckndex.app/externas/). Corre al cambiar
 # la lista y se puede correr a mano; solo baja las que faltan.
 on:
