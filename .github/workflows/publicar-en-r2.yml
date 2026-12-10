@@ -14,6 +14,12 @@ on:
       - "Pokedex/**"
       - "trainers/**"
       - "externas/**"
+  # El índice (data/indice_imagenes.json) lo commitea la Action "Actualizar índice de imágenes" con el
+  # token de GitHub, y esos push no disparan otras Actions: sin esto, R2 se quedaba con el índice viejo
+  # y la app no encontraba las imágenes nuevas.
+  workflow_run:
+    workflows: ["Actualizar índice de imágenes"]
+    types: [completed]
   workflow_dispatch: {}
 
 concurrency:
