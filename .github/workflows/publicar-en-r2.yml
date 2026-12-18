@@ -60,8 +60,10 @@ jobs:
             exit 0
           fi
           # --checksum: compara por MD5, porque el checkout le pone fecha nueva a todos los archivos.
+          # externas/pokemon-card/ no está en git (~1 GB): se sube a mano a R2 con
+          # scripts/subir_pokemon_card_r2.mjs. El --exclude evita que el sync la borre del bucket.
           for carpeta in data Pokedex trainers externas; do
-            rclone sync "$carpeta" "r2:deckndex-media/$carpeta" \
+            rclone sync "$carpeta" "r2:deckndex-media/$carpeta" --exclude "pokemon-card/**" \
               --checksum --transfers 16 --stats-one-line --stats 30s \
               --header-upload "Cache-Control: public, max-age=86400"
           done
