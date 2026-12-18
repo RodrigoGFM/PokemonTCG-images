@@ -11,7 +11,10 @@ externas/pokemon-card-errores.csv (id de la carta, URL, error); las que bajan pe
 byte a byte entre cartas distintas (posible imagen de relleno) quedan en
 externas/pokemon-card-repetidas.csv.
 
-Uso: python scripts/copiar_pokemon_card.py <deckndex-data> [hilos]
+Uso: python scripts/copiar_pokemon_card.py <deckndex-data> [hilos] [carpeta extra ...]
+
+Las carpetas extra (ej. shared/src/androidMain/assets/tcg/cartas_ja del repo de la app, que tiene
+más cartas que catalogo-propio) se recorren buscando las URL en cualquier .json.
 """
 import csv
 import glob
@@ -19,6 +22,7 @@ import hashlib
 import io
 import json
 import os
+import re
 import sys
 import threading
 import time
@@ -57,10 +61,19 @@ def urls_del_catalogo(datos):
     return por_url
 
 
+def urls_de_carpeta(carpeta, por_url):
+    patron = re.compile(re.escape(PREFIJO) + r'[^"\\s]+')
+    for f in glob.glob(os.path.join(carpeta, "**", "*.json"), recursive=True):
+        for url in patron.findall(open(f, encoding="utf-8").read()):
+            por_url[url].append(os.path.basename(f))
+
+
 def main():
     datos = sys.argv[1]
     hilos = int(sys.argv[2]) if len(sys.argv) > 2 else 4
     por_url = urls_del_catalogo(datos)
+    for extra in sys.argv[3:]:
+        urls_de_carpeta(extra, por_url)
     pendientes = [u for u in por_url if destino(u) and not os.path.exists(destino(u))]
     print(f"{len(por_url)} imágenes en el catálogo, {len(pendientes)} por bajar", flush=True)
 
